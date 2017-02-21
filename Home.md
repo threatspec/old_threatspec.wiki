@@ -1,5 +1,3 @@
-# Home
-
 This wiki is the home of the community focused documentation. This will include how to participate in the community, how to make code contributions, developer-centric documentation, and in-depth tutorials etc.
 
 You can find the main website at https://threatspec.org
