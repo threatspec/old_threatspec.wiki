@@ -32,3 +32,13 @@ Our mission is to make secure-by-design a practical reality for all developers a
 * Web design
 * Threat modelling, security review
 * Documentation writing
+
+## Teams
+
+### Software development
+
+### Security
+
+### Documentation
+
+### Web
