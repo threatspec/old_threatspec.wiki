@@ -2,6 +2,10 @@ This wiki is the home of the community focused documentation. This will include 
 
 You can find the main website at https://threatspec.org
 
+This document is being written with the help of the following two books:
+* http://www.artofcommunityonline.org/
+* http://producingoss.com/
+
 # TODO
 
 * Identify how we can divide our community into teams.
@@ -14,10 +18,6 @@ You can find the main website at https://threatspec.org
 * Produce a Code of Conduct.
 
 # Community
-
-This document is being written with the help of the following two books:
-* http://www.artofcommunityonline.org/
-* http://producingoss.com/
 
 ## Mission
 
