@@ -2,6 +2,17 @@ This wiki is the home of the community focused documentation. This will include 
 
 You can find the main website at https://threatspec.org
 
+# TODO
+
+* Identify how we can divide our community into teams.
+* Ensure that teams can communicate clearly and effectively.
+* Attract a diverse range of contributors to our community to get involved and contribute to our goals.
+* Build an environment conductive to our wider goals.
+* Define the scope of each team, and help team members understand that scope.
+* Understand the extent and range of collaboration between our teams.
+* Encourage diversity and opportunity in the community.
+* Produce a Code of Conduct.
+
 # Community
 
 This document is being written with the help of the following two books:
@@ -41,4 +52,4 @@ Our mission is to make secure-by-design a practical reality for all developers a
 
 ### Documentation
 
-### Web
+### Marketing
