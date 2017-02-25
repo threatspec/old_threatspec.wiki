@@ -53,3 +53,21 @@ Our mission is to make secure-by-design a practical reality for all developers a
 ### Documentation
 
 ### Marketing
+
+## Communications
+
+### Website
+
+### Wiki
+
+### GitHub
+
+### Twitter
+
+### Google Groups
+
+### IRC
+
+### Blog?
+
+### Reddit
