@@ -2,9 +2,7 @@ Welcome to the ThreatSpec Wiki. Here you will find all the user and developer do
 
 The documentation is broken down into the following pages which are available from the menu on the right.
 
-# WARNING
-
-This Wiki is a work in progress and is not yet complete.
+**Please note:** This Wiki is a work in progress and is not yet complete.
 
 # Community
 
