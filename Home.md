@@ -2,11 +2,11 @@ Welcome to the ThreatSpec Wiki. Here you will find all the user and developer do
 
 The documentation is broken down into the following pages which are available from the menu on the right.
 
-## Community
+# Community
 
 Information about how to participate in the ThreatSpec community. This includes how to contribute to the project as a developer and how to get more involved as a user.
 
-## Specifications
+# Specifications
 
 ThreatSpec is made up of 3 main components:
 
@@ -16,10 +16,10 @@ ThreatSpec is made up of 3 main components:
 
 This page covers the standards that govern points 1 and 2 above.
 
-## Tools
+# Tools
 
 As per the list above, ThreatSpec is also a collection of scripts and tools to parse code and generate threat model reports. This page is a catalogue of tools that have been created.
 
-## Tutorials
+# Tutorials
 
 A collection of user-focused tutorials aimed at helping developers and security engineers get started with ThreatSpec.
