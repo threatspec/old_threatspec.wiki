@@ -6,7 +6,7 @@ The documentation is broken down into the following pages which are available fr
 
 Information about how to participate in the ThreatSpec community. This includes how to contribute to the project as a developer and how to get more involved as a user.
 
-## Specification
+## Specifications
 
 ThreatSpec is made up of 3 main components:
 
