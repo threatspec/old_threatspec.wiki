@@ -1,8 +1,7 @@
-This wiki is the home of the community focused documentation. This will include how to participate in the community, how to make code contributions, developer-centric documentation, and in-depth tutorials etc.
+This page describes how to participate in the community, how to make code contributions and includes developer-centric documentation.
 
-You can find the main website at https://threatspec.org
+It is being written with the help of the following two books:
 
-This document is being written with the help of the following two books:
 * http://www.artofcommunityonline.org/
 * http://producingoss.com/
 
