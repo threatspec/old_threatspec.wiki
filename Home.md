@@ -8,6 +8,10 @@ The documentation is broken down into the following pages which are available fr
 
 Information about how to participate in the ThreatSpec community. This includes how to contribute to the project as a developer and how to get more involved as a user.
 
+# Tools
+
+As per the list above, ThreatSpec is also a collection of scripts and tools to parse code and generate threat model reports. This page is a catalogue of tools that have been created.
+
 # Specifications
 
 ThreatSpec is made up of 3 main components:
@@ -26,6 +30,3 @@ https://github.com/threatspec/specifications/blob/master/code_annotations-0.1.md
 
 https://github.com/threatspec/specifications/blob/master/lair_schema-0.1.json
 
-# Tools
-
-As per the list above, ThreatSpec is also a collection of scripts and tools to parse code and generate threat model reports. This page is a catalogue of tools that have been created.
