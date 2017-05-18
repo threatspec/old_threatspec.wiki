@@ -21,7 +21,3 @@ This page covers the standards that govern points 1 and 2 above.
 # Tools
 
 As per the list above, ThreatSpec is also a collection of scripts and tools to parse code and generate threat model reports. This page is a catalogue of tools that have been created.
-
-# Tutorials
-
-A collection of user-focused tutorials aimed at helping developers and security engineers get started with ThreatSpec.
