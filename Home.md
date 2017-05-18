@@ -16,7 +16,15 @@ ThreatSpec is made up of 3 main components:
 2. A way of representing the threat model information in a generic, language-agnostic format
 3. A set of tools to parse code and generate different types of reports.
 
-This page covers the standards that govern points 1 and 2 above.
+This section covers the standards that govern points 1 and 2 above.
+
+## Code Annotations
+
+https://github.com/threatspec/specifications/blob/master/code_annotations-0.1.md
+
+## Intermediate JSON
+
+https://github.com/threatspec/specifications/blob/master/lair_schema-0.1.json
 
 # Tools
 
