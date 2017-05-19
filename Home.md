@@ -24,9 +24,8 @@ This section covers the standards that govern points 1 and 2 above.
 
 ## Code Annotations
 
-https://github.com/threatspec/specifications/blob/master/code_annotations-0.1.md
+https://github.com/threatspec/threatspec/blob/master/specifications/code_annotations.md
 
-## Intermediate JSON
+## ThreatSpec JSON Schema
 
-https://github.com/threatspec/specifications/blob/master/lair_schema-0.1.json
-
+https://github.com/threatspec/threatspec/blob/master/specifications/schema.json
