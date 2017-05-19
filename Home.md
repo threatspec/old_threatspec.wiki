@@ -1,14 +1,12 @@
 Welcome to the ThreatSpec Wiki. Here you will find all the user and developer documentation, as well as information about the various ThreatSpec scripts and tools.
 
-The documentation is broken down into the following pages which are available from the menu on the right.
-
 **Please note:** This Wiki is a work in progress and is not yet complete.
 
-# Community
+# Community Page
 
 Information about how to participate in the ThreatSpec community. This includes how to contribute to the project as a developer and how to get more involved as a user.
 
-# Tools
+# Tools Page
 
 As per the list above, ThreatSpec is also a collection of scripts and tools to parse code and generate threat model reports. This page is a catalogue of tools that have been created.
 
