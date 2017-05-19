@@ -8,7 +8,7 @@ Information about how to participate in the ThreatSpec community. This includes 
 
 # Tools Page
 
-Scripts and tools that parse code and generate threat model reports. This page is a catalogue of tools that have been created.
+A catalogue of scripts and tools that parse code and generate threat model reports. 
 
 # Specifications
 
